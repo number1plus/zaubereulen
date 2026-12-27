@@ -421,3 +421,10 @@ footer nav { display: grid; gap: 6px; }
 .kleingedruckt { margin-top: 16px; font-size: 15px; }
 .facts a { color: var(--olive-ink); }
 @media (max-width: 1020px) { .bewertung, .stimmen { grid-template-columns: 1fr; } .facts a { display: inline-flex; align-items: center; min-height: 44px; } }
+.stimme { display: grid; gap: 12px; align-content: start; } .stimme h3 { margin: 0; }
+.eine .stimme { align-content: start; } .eine .stimme p { font-size: 17px; }
+.zitate { display: grid; gap: 18px; }
+.eine .zitate { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.zitat { margin: 0; padding-left: 16px; border-left: 4px solid var(--peach); display: grid; gap: 6px; align-content: start; }
+.zitat blockquote { margin: 0; } .zitat blockquote p, .eine .zitat blockquote p { font-size: 19px; font-weight: 600; line-height: 1.4; }
+.zitat figcaption { font-size: 16px; }

@@ -408,3 +408,16 @@ footer nav { display: grid; gap: 6px; }
   .consent { min-height: 44px; } .consent input { width: 24px; height: 24px; flex: none; }
 }
 .crumbs ol { align-items: center; }
+/* Google-Bewertungen */
+.bewertung { display: grid; grid-template-columns: 290px 1fr; gap: 16px; }
+.note-karte, .stimme { background: var(--paper); border-radius: 22px; padding: 24px; }
+.note-karte { display: grid; gap: 10px; align-content: center; }
+.zahl { display: flex; align-items: baseline; gap: 10px; font-weight: 700; }
+.zahl strong { font: 400 72px/1 var(--font-script); color: var(--peach-text); }
+.stimmen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.eine .stimmen { grid-template-columns: 1fr; }
+.eine .stimme { display: grid; align-content: center; } .eine .stimme p { font-size: 20px; max-width: 34em; }
+.stimme h3 { font-size: 20px; color: var(--olive-ink); margin-bottom: 8px; }
+.kleingedruckt { margin-top: 16px; font-size: 15px; }
+.facts a { color: var(--olive-ink); }
+@media (max-width: 1020px) { .bewertung, .stimmen { grid-template-columns: 1fr; } .facts a { display: inline-flex; align-items: center; min-height: 44px; } }

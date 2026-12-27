@@ -373,3 +373,38 @@ footer nav { display: grid; gap: 6px; }
 @media (max-width: 560px) { .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Handy: Ballon links nicht über der Überschrift, Abstand unter "Gina & Lena" */
 @media (max-width: 860px) { #team > .deco.single { display: none; } .team-teaser .bios { margin-top: 28px; } }
+/* ---------- Playbook-Bausteine (28.12.2026) ---------- */
+/* Ersatzschrift mit angepasster Breite, damit beim Laden nichts springt */
+@font-face { font-family: "Source Sans Ersatz"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); size-adjust: 92%; ascent-override: 111%; descent-override: 43%; line-gap-override: 0%; }
+:root { --font-body: "Source Sans 3", "Source Sans Ersatz", "Segoe UI", system-ui, sans-serif; }
+.blick-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(20px, 3vw, 36px); align-items: start; }
+.fakten { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: 22px; overflow: hidden; font-size: 17px; }
+.fakten th, .fakten td { padding: 12px 22px; text-align: left; vertical-align: top; border-top: 1px solid var(--t-mauve); }
+.fakten tr:first-child > * { border-top: 0; }
+.fakten th { width: 9.5em; color: var(--olive-ink); font-weight: 700; }
+.fakten a, .motto-karte a, .bio a, .byline a { color: var(--peach-text); font-weight: 600; }
+.eignung { display: grid; gap: 16px; }
+.eignung > div { border-radius: 22px; padding: 20px 24px; background: var(--t-sage); }
+.eignung > .nein { background: var(--t-rose); }
+.eignung h3 { font-size: 19px; margin-bottom: 8px; }
+.eignung ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; font-size: 17px; }
+.byline { margin-top: 22px; font-size: 16px; }
+.steps.vier { grid-template-columns: repeat(4, 1fr); margin-bottom: 44px; }
+.steps.vier::before { right: 20%; }
+.motto-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.motto-karte { background: var(--paper); border-radius: 22px; padding: 22px 24px; display: grid; gap: 8px; align-content: start; scroll-margin-top: 90px; }
+.motto-karte h3 { color: var(--olive-ink); }
+.motto-karte p { font-size: 17px; }
+.motto-karte:target { box-shadow: 0 0 0 3px var(--rose); }
+@media (max-width: 960px) { .blick-grid, .steps.vier { grid-template-columns: 1fr; } .motto-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .motto-grid { grid-template-columns: 1fr; } .fakten th, .fakten td { padding: 11px 16px; } .fakten th { width: 7.6em; } }
+/* Zeilen höchstens etwa 75 Zeichen */
+.section-head p, .sub-note, .textblock p, .crosslinks p, .faq details p { max-width: 34.5em; }
+/* Tippflächen am Handy mindestens 44 px */
+@media (max-width: 1020px) {
+  .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  footer a, .channel a, .clip a, .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+  footer nav, footer address { gap: 0; }
+  .consent { min-height: 44px; } .consent input { width: 24px; height: 24px; flex: none; }
+}
+.crumbs ol { align-items: center; }

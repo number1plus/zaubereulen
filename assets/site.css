@@ -428,3 +428,4 @@ footer nav { display: grid; gap: 6px; }
 .zitat { margin: 0; padding-left: 16px; border-left: 4px solid var(--peach); display: grid; gap: 6px; align-content: start; }
 .zitat blockquote { margin: 0; } .zitat blockquote p, .eine .zitat blockquote p { font-size: 19px; font-weight: 600; line-height: 1.4; }
 .zitat figcaption { font-size: 16px; }
+.zeiten { font-size: 17px; max-width: 30em; }
